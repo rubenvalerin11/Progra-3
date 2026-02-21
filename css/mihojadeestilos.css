@@ -1,0 +1,401 @@
+/*
+Identificadores::
+SON ELEMENTOS QUE SE USAN SOLO UNA VEZ EN UN ARCHIVO HTML.
+SE USA IDENTRIFICADOR PARA DECLARAR UN BLOQUE DENTRO DE CSS.
+Ejemplo;
+en el css: login ( bloque de codigo css)
+en el html: un <div con id="login">
+---------------------
+clases:
+se usan para declarar elementos que se usaran mas de una vez enhj el mismo archivo.
+se usa .nombreClase para declarar un bloque de codigo asociado
+en el css .button_reset(bloque)
+en el html <button type="reset" title="hola"class="button_reset">
+*/
+
+body
+{
+    font-family: sans-serif, Verdana, Arial; /* se define el tipo de letra general*/
+    font-weight:normal;
+    font-size: 100%;
+    color: #03f; /*rgb red green blue 0-f0-0255 */
+    margin:0;
+    background-color: #fc3;
+}
+
+h1
+{
+    color: #c00;
+}
+
+h5
+{
+    color:#0F0;
+}
+
+#contenedor
+{
+       display: flex; /* flex es flexible a los dispositivos, inlimne todos los elementos van en una sola linea.
+                     block estos elementos se ajustan a un bloque */
+       align-items:center; /* los elementos dentro del contenedor se van alinear al centro */
+       justify-content: center;
+       margin:0px 20px 0px 20px; /* Reloj 12 arriba 3 derecha 6 abajo y 9 izquierda */
+       padding:0; /* relleno del borde para adentro */
+       min-width:100vw;
+       min-height:100vh;
+       /*background-color: #99c; */
+       background-image:url(../imagenes/fondoweb.jpg)   ;
+       background-size: cover; /* la imagen de fondo se ajusta al tamaño del contenedor */
+
+}
+
+#contenedorcentrado
+{
+    display:flex;
+    align-items:center;
+    justify-content: center;
+    flex-direction: row; /*row llena de izq a derecha */
+    min-width:380px;
+    min-height:200px;
+    width:90%;
+    padding:30px;
+    background-color:#0CF;  
+    opacity:.70 ; /*se define la trasnparencia entre 0 a 1.0*/
+    filter:alpha(opacity=70); /* para navegadores antiguos */
+    box-sizing: border-box;
+}
+
+#login
+{
+    width:100%;
+    min-width:520px;
+    max-width:520px;
+    padding:50px 40px 50px 100px;
+    background-color: #f93;
+    box-sizing: border-box;
+
+    border-radius:90px 90px 90px 90px; /* se define el radio de las esquinas del bloque, se puede definir cada esquina por separado o todas iguales */
+    opacity: .90;
+    filter: alpha(opacity=90);
+
+}
+
+#login label
+{
+    display: block;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size:120%;
+    color:#00f;
+    margin-top:15px;
+}
+
+#login input
+{
+    display: block;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size:120%;
+    color:#00f;
+    margin:10px 20px 10px 20px;
+    width:90%;
+    height:40px;
+    padding:3px 15px 3px 15px;
+    border-radius:30px ;
+    box-sizing: border-box;
+    border:#000 dashed 3px;
+
+}
+
+#login select
+
+{
+    display: block;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size:90%;
+    color:#03f;
+    margin:10px 20px 10px 20px;
+    width:80%;
+    height:40px;
+    padding:3px 15px 3px 15px;
+    border-radius:15px ;
+    box-sizing: border-box;
+
+}
+
+
+.button_submit
+{
+    display: block;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size:110%;
+    color:#30c;
+    width:45%;
+    height:50px;
+    border-radius:20px 5px 20px 5px;
+    box-sizing: border-box;
+    background-color:#f00 ;
+    margin-top:10px;
+}
+
+.button_reset
+{
+    display: block;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size:110%;
+    color:#30c;
+    width:45%;
+    height:50px;
+    border-radius:20px 5px 20px 5px;
+    box-sizing: border-box;
+    background-color:#f00 ;
+    margin-top:10px;
+}
+
+/**********************************************************************************************************
+ DISEÑO RESPONSIVO AQUI VAMOS
+ */
+@media all and (max-width: 1200px)
+{
+#contenedor
+{
+
+ background-image:url(../imagenes/fondoweb.jpg);
+ background-size:cover; /*cover escala la imagen, contain no estira ni recorta*/
+}
+ 
+#contenedorcentrado
+{
+ flex-direction: row-reverse;
+ min-width:850px;
+ max-width:1200px;
+ width:95%;
+ background-color:#F33;
+ opacity:0.50;
+ filter: alpha(opacity=50);  
+} 
+
+#login
+{
+ font-family:Arial, Helvetica, sans-serif;
+ background-color:#0F6;
+ margin-right:130px; 
+ 
+}
+
+#ladoderecho
+{
+ padding: 20px 10px 20px 10px;
+ border:#00f dotted 8px;
+ margin-left:100px; 
+}
+
+.titulo1
+{
+ font-size: 190%;
+ color:#000;
+}
+
+.titulo2
+{
+ font-size: 150%;
+ color:#f00;
+}
+
+.titulo3
+{
+ font-size: 110%;
+ color:#0ff;
+}
+
+hr
+{
+ border-top: 2px double #009;
+ border-bottom:1px solid #FFF; 
+}
+
+
+.button_submit
+{
+ font-family:"Arial Black", Gadget, sans-serif;
+ font-size:90%;
+ color:#FF3;
+ width:48%;
+ height:40px;
+ border-radius:25px 25px 25px 25px;
+ box-sizing:border-box;
+ background-color:#06F;
+ margin-top:10px;
+ border:#f00 dashed 2px;
+}
+
+.button_reset
+{
+ font-family:"Arial Black", Gadget, sans-serif;
+ font-size:90%;
+ color:#ff3;
+ width:48%;
+ height:40px;
+ border-radius:25px 25px 25px 25px;
+ box-sizing:border-box;
+ background-color:#06f;
+ margin-top:10px;
+ border:#f00 dashed 2px;
+ 
+}
+
+}
+/*****************************************************/
+@media all and (max-width: 850px)
+{
+#contenedor
+{
+
+ background-image:url(../imagenes/fondo2.jpg);
+ background-size:cover; /*cover escala la imagen, contain no estira ni recorta*/
+} 
+
+#contenedorcentrado
+{
+ flex-direction: column;
+ min-width:500px;
+ max-width:850px;
+ width:90%;
+ background-color:#c6c;
+ opacity:0.70;
+ filter:alpha(opacity=40); 
+} 
+#login
+{
+ font-family:Arial, Helvetica, sans-serif;
+ background-color:#FC6;
+ margin:50px 75px 10px 75px; 
+ 
+ 
+}
+#ladoderecho
+{
+ min-width:520px;
+ max-width:520px;
+ padding: 20px 10px 20px 10px;
+ border:#00f solid 8px;
+ margin: 10px 100px 10px 100px; 
+ background-color:#9CF;
+}
+
+.titulo1
+{
+ font-size: 160%;
+ color:#000;
+}
+
+.titulo2
+{
+ font-size: 120%;
+ color:#f00;
+}
+
+.titulo3
+{
+ font-size: 100%;
+ color:#0ff;
+} 
+
+#ladoderecho h1
+{
+ font-size:110%;
+ color:#00f; 
+
+}
+
+.button_submit
+{
+ font-family:"Arial Black", Gadget, sans-serif;
+ font-size:90%;
+ color:#FF3;
+ width:75%;
+ height:60px;
+ border-radius:25px 25px 25px 25px;
+ box-sizing:border-box;
+ background-color:#06F;
+ margin-top:10px;
+ border:#f00 solid 2px;
+}
+
+.button_reset
+{
+ font-family:"Arial Black", Gadget, sans-serif;
+ font-size:90%;
+ color:#ff3;
+ width:75%;
+ height:60px;
+ border-radius:25px 25px 25px 25px;
+ box-sizing:border-box;
+ background-color:#06f;
+ margin-top:10px;
+ border:#f00 solid 2px;
+ 
+}
+
+
+}
+
+/*****************************************************/
+@media all and (max-width: 600px)
+{
+#contenedor
+{
+
+ background-image:url(../imagenes/fondo2.jpg);
+ background-size:cover; /*cover escala la imagen, contain no estira ni recorta*/
+} 
+
+#contenedorcentrado
+{
+ flex-direction: column-reverse;
+ min-width:380px;
+ max-width:600px;
+ width:95%;
+ background-color:#fff;
+ opacity:0.80;
+ filter:alpha(opacity=80); 
+}  
+
+#login
+{
+ font-family:Arial, Helvetica, sans-serif;
+ background-color:#FC6;
+ margin:50px 75px 10px 75px; 
+ min-width:480px;
+ max-width:480px;
+ border-radius: 25px 25px 10px 10px;
+ 
+}
+#ladoderecho
+{
+ border-radius: 10px 10px 25px 25px;
+ min-width:480px;
+ max-width:480px;
+ padding: 20px 10px 20px 10px;
+ border:#00f solid 8px;
+ margin: 10px 100px 10px 100px; 
+ background-color:#9CF;
+} 
+ 
+.button_submit
+{
+
+ width:85%;
+ font-size:180%; 
+ height:70px;
+ border-radius:10px 10px 10px 10px;
+
+}
+
+.button_reset
+{
+ width:85%;
+ font-size:180%;
+ height:70px;
+ border-radius:10px 10px 10px 10px;
+  
+}
+}
