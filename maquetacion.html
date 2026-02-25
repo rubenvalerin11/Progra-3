@@ -4,80 +4,88 @@
  <head>
      <meta charset="utf-8" />
         <title>Maquetaci&oacute;n</title>
-        <link rel="stylesheet" href="css/mihojadeestilos.css"/>
-        <style type="text/css">
+        <link rel="stylesheet" href="./css/mihojadeestilos.css"/>
+<style type="text/css">
+form {
+    max-width: 400px;
+    margin: 20px auto;
+}
+label {
+    display: block;
+    margin-top: 10px;
+}
+input {
+    width: 100%;
+            padding: 8px;
+            margin-top: 5px;
+        }
+        .error {
+            color: red;
+            font-size:16px;
+        }
+    </style>
 
-  </style>
-        
-  <script>
-  </script>
-        
-    </head>
+  <!-- Link del JavaScript-->
+    <script src="./js/mijs.js">
+
+    </script>
+ 
+</head>
 <body>
  <div id="contenedor">
-       <div id="contenedorcentrado">
-          <div id="login">
-                <h1>Formulario </h1>
-                <form name="registro" action="" method="post">
-                    <label for="usuario">Usuario:</label>
-                    <input type="text" name="usuario" placeholder="Digite su usuario" required> 
-                    <!-- required hace que el campo sea obligatorio para el browser-->
-                    <label for="password" > Contrase&ntilde;a</label>
-                    <input type="password" name="password" placeholder="Digite su clave" required>
-                    <label for="password2" > Contrase&ntilde;a</label>
-                    <input type="password" name="password2" placeholder="Confirme su clave" required>
-                    <label for="correo">Correo: </label> 
-                    <input type="text" name="correo"  placeholder="Digite su correo"  required>
-                    <label for="genero"> G&eacute;nero:</label>
-                    <select name="genero">
-                        <option>Masculino</option>
-                        <option selected>Femenino</option>
-                        <option>Otro</option>
-                    </select>
-                    <label for="estadoCivil"> Estado Civil:</label>
-                    <select name="estados">
-                        <option>Soltero</option>
-                        <option >Casado</option>
-                        <option>Viudo</option>
-                        <option>Uni&oacute;n Hecho</option>
-                        <option selected>Divorciado</option>
-                    </select>
-                    <button type="submit" class="button_submit" title="Presione para registrar sus datos" name="ingresar">Registrar</button>
+  <div id="contenedorcentrado">
+   <div id="login">
+    <h2>Formulario de Registro</h2>
+    <!-- span permite manipular el contenido un html desde javascript, actualizaciones dinamicas de la pag-->
+    <form id="registrationForm"  action="https:uia.ac.cr/" method="post">
+        <label for="identificacion">Identificación:</label>
+        <input type="text" id="identificacion" name="identificacion" required>
 
-                    <button type="reset" class="button_reset"  title="Presione para borrar los campos" name="reset">Borrar </button>
-                    
+<!-- onChange es para cuando se sale del input o se pierde el enfoque, por ej tab-->
+        <label for="nombre">Nombre:</label>
+        <input type="text" id="nombre" name="nombre" required >
 
-                </form>
+<!-- oninput es para cada vez que se digita dentro del control o input  -->
+        <label for="telefono">Teléfono:</label>
+        <input type="tel" id="telefono" name="telefono" required>
+ 
+        <label for="correo">Correo Electrónico:</label>
+        <input type="email" id="correo" name="correo" required>
+
+        <label for="edad">Edad:</label>
+        <input type="number" id="edad" name="edad" min="0" max="120" required>
+  
+        <label for="salario">Salario:</label>
+        <input type="number" id="salario" name="salario" required>
+
+        <label for="direccion">Dirección:</label>
+        <input type="text" id="direccion" name="direccion" required>
+
+
+        <label for="tipoSangre">Tipo de Sangre:</label>
+        <input type="text" id="tipoSangre" name="tipoSangre" required>
+
+
+        <label for="estatura">Estatura (cm):</label>
+        <input type="number" id="estatura" name="estatura" min="0" required>
+
+
+        <label for="peso">Peso (kg):</label>
+        <input type="number" id="peso" name="peso" min="0" required>
+        <span class="error" id="pesoError"></span>
+
+
+        <label for="licencia">Licencia de Conducir:</label>
+        <input type="text" id="licencia" name="licencia" required>
+
+  </br>
+        <button type="submit" class="button_submit" onclick="return validarForm()">Enviar</button>
+        <button type="reset" class="button_reset">Limpiar</button>        
+    </form>
+    
         </div><!-- cierre de login -->
-         <div id="ladoderecho">
-            <h1> hola mundo </h1>
-             <div class="titulo1">
-                 Bienvenidos
-                </div>
-                <div class="titulo2">
-                Modulo de Ingreso
-                </div>
-                <div class="titulo3">
-                 Debe estar registrado
-                </div>
-                
-                <hr>
-    <div class="footer">
-                 <a href="#"> Olvido su contrase&ntilde;a</a>
-                    <h5>Hola!</h5>
-                    <a href="#"> Desea registrarse</a>
-                </div>
-            
-            </div> <!--fin lado derecho-->
-        
-
-        </div><!---contenedorcentrado-->
-                 
+        </div><!---contenedorcentrado-->         
         </div><!---contenedor-->
-
-
 
 </body>
 </html>
-
- 
